@@ -16,8 +16,7 @@ compatibility_date = "2024-09-23"
 
 [[kv_namespaces]]
 binding = "MUSIC_KV"
-id = "your-kv-namespace-id"
-# preview_id = "your-preview-kv-id"   
+id = "your-kv-namespace-id" 
 ```
 Create the namespace:
 ```bash
